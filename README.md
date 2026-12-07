@@ -5,7 +5,9 @@ I build small, open-source tools that make Web3 and AI development easier. The 7
 ## Live Projects
 
 - **[Fee & Token](https://vassals.github.io/fee-and-token/)** — A browser-only calculator for blockchain fees and AI token budgets, with live public pricing and manual overrides. [Source](https://github.com/vassals/fee-and-token)
-- *More utilities will appear here as they ship.*
+- **[Watchlist by Mood](https://vassals.github.io/watchlist-by-mood/)** — Spoiler-free film, TV, and anime picks by mood, with a shortlist stored in your browser. [Source](https://github.com/vassals/watchlist-by-mood)
+- **[Anything Migration Helper](https://vassals.github.io/anything-migration-helper/)** — A local ZIP inventory and migration checklist for Anything app exports. [Source](https://github.com/vassals/anything-migration-helper)
+- **[Addictin](https://addictin.online/)** — A bilingual catalog for discovering films, TV series, and anime.
 
 ## Open for Fast Micro-Tasks & Bounties
 
