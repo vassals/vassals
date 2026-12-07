@@ -6,6 +6,8 @@ I build small, open-source tools that make Web3 and AI development easier. The 7
 
 - **[Fee & Token](https://vassals.github.io/fee-and-token/)** — A browser-only calculator for blockchain fees and AI token budgets, with live public pricing and manual overrides. [Source](https://github.com/vassals/fee-and-token)
 - **[Watchlist by Mood](https://vassals.github.io/watchlist-by-mood/)** — A small film, series, and anime picker with mood filters and a locally saved watchlist. [Source](https://github.com/vassals/watchlist-by-mood)
+- **[Movie Night Tiebreaker](https://vassals.github.io/movie-night-tiebreaker/)** — A pass-the-phone ballot for 2–8 viewers, with a shareable winner link. [Source](https://github.com/vassals/movie-night-tiebreaker)
+- **[Anime First Episode](https://vassals.github.io/anime-first-episode/)** — A three-question anime picker with spoiler-free starting points and content notes. [Source](https://github.com/vassals/anime-first-episode)
 - **[Anything Migration Helper](https://vassals.github.io/anything-migration-helper/)** — A browser-only ZIP inventory and migration checklist for Anything app exports. [Source](https://github.com/vassals/anything-migration-helper)
 - **[Addictin](https://addictin.online/)** — Browse and discover films, series, and anime.
 
